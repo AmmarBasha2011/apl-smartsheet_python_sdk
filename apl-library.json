@@ -1,0 +1,20 @@
+{
+  "name": "smartsheet_python_sdk",
+  "package": "smartsheet-python-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة smartsheet_python_sdk — مكتبة smartsheet للغة APL للغة APL",
+  "description": "مكتبة smartsheet للغة APL. كلمات عربية للغة APL تلف حزمة smartsheet.",
+  "entry": "smartsheet_python_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "smartsheet-python-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "smartsheet_python_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-smartsheet_python_sdk"
+}
